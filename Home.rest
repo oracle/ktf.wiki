@@ -1,0 +1,10 @@
+.. Kernel Test Framework documentation master file, created by
+   sphinx-quickstart on Thu Apr 27 14:15:07 2017.
+   You can adapt this file completely to your liking, but it should at least
+   contain the root `toctree` directive.
+
+Kernel Test Framework documentation
+===================================
+
+Documentation for KTF is in reStructuredText under doc in the source code 
+- I haven't yet been able to figure out how to make it transparently formatted here.
