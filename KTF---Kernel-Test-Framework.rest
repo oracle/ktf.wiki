@@ -7,4 +7,5 @@ Documentation
 =============
 
 Documentation for KTF is in reStructuredText under doc in the source code 
-- I haven't yet been able to figure out how to make it transparently formatted here.
+- I haven't yet been able to figure out how to make it transparently formatted here, 
+but you can look at a pregenerated version here: http://heim.ifi.uio.no/ktf
